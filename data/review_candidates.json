@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-27T12:42:08.572270+00:00",
+  "last_checked": "2026-11-28T11:57:30.062162+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -1219,6 +1219,26 @@
       "publisher": "Punekar News",
       "published": "Mon, 23 Nov 2026 05:20:21 GMT",
       "discovered": "2026-11-27",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "24c9638de13079bc4635",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcTJPS1RQN2g4eG04d2VBTTdSQnpDckExWFZwRUxnV2ZQODlJTXlDVkNvd1o3QTFTcXBNbTdLRFJzd1NIRThDeklBTEZwb2RWT3gxLUNVNU5lbzlCdkhkcWRJR0xjS2FlQi1IcVA0NVFsNFk0d09PbG9ERXNub0ZuTXAyRVJ4LVBmaG1FZ25YanFINnBIcnFTU2wtVmVFSUtPMDVhbXR3aHc0QVZxdjBtSXFWQXU1dUhwTVlDMWs5VWtQYTJPczc4SVoySG41U0RMXzZ1TzFqc282a0VZYW5TUmxMekVfQQ?oc=5",
+      "publisher": "NDTV Profit",
+      "published": "Fri, 27 Nov 2026 14:16:07 GMT",
+      "discovered": "2026-11-28",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "12995dfa88d5fee74c87",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblZTV2Q3QnF6czluMzIybUFuLUdONGRaMFRBcEdTcG1YLUZRTGhNbEk3TWhUbnduMnRKeUhWSUdqY19wTkpnU3hIUk5oUnZVMTk1Sll6STJnT2g3NmdseW5haGFBSmg4MDMtV3dWMm1nYXp2SzJOaTNpcDUzNTJqV0RWcnQzMTNFTWVwdUJlX3RLcjdJS09jVXRRLWtKSmVodUJIbk1sLWMwTWJGR1RiVTQtWUo3OWJmbC1pdDl4Nno4cGhJZGhQV19rTFphT3B3eDE4RmpRZ3RLbDJXeFlrT3Rjd9IB6AFBVV95cUxQaUxGMXU3M05KcHIyZUJ0NWRtTlZQTXNDaHd4LW5SQXh4aUZCLWgtV2NLcm9nZTJlNFJHSTVlLTkxR2pZNHhhMmp2YjJmblJrMFc1eGE4S3g4M2NIZGJSN0dVZWxRVkR3M0hhaDd4eV92SFZiM3hyYTlzdF83b0QxWWx0NGQwSGxaRXdFZTdWb3lIb0FWMGMyQTdjNld0LXlKS1hMdDVFVkdFYUtkY2YtTi1TTzIydXdfQWhmODBCeGtsSTVSd3oyQVc0bmM5Z3NDX2JHSVQxdXpRR1R5VHM4VFFlTHl1azJM?oc=5",
+      "publisher": "Free Press Journal",
+      "published": "Fri, 27 Nov 2026 14:42:10 GMT",
+      "discovered": "2026-11-28",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
