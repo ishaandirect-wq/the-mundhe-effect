@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-28T11:57:30.062162+00:00",
+  "last_checked": "2026-11-29T12:08:18.939163+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -1239,6 +1239,26 @@
       "publisher": "Free Press Journal",
       "published": "Fri, 27 Nov 2026 14:42:10 GMT",
       "discovered": "2026-11-28",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "64d7a8b9a0be805e86c7",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTEFpS1R1ZUhNdVdPNXJDYlh2SkViOUJiUFMxb3ZOdTNwa0RiWFRidHhabXFJVGN2cWdSZzdPOEhSVWFZb0Y3Y29yeW0ySzBBVkRLZW9MOU5LbFUtZ2N4X0FucGRUVTVOTWFsSlhmVHBtT1hrMl9kaHp6QWtLbG04cjJJNXo1U2FicEJlbGtUYVRockxsdERTRXloSUlpOHg1cTYyTU8wdXY3dzlGWHQtdDEzWXlqeERXY2hvNWJKUmV4Tlo5M3ZHajhfelcxU1J6OEZtRi1vSkZvMnNPSmdSbzVzMkVna3pSUWNzaTFfY9IB9AFBVV95cUxNSjRfUkRaZEYycGZWMFdadjZGakNLMGIzV2NwNmRVQjZOaDJwMnl5QXRYV1ZQSzN4YmdMOEJBNTlZTThFaVF3SWVBeGRPYXFkQkxFRUx6eXFfeGpuNUVkN0ltaXNSaGkwWWE0ODh1bmYzV0ZraDIzWTlOaHYxekRUb1QtdzBnNGJaeFJPRjE5dTAtUjlLYjgwai1wOS1fOUVsN2ZYR2lqTG1hamNLMENnb01rMFVXeWFISEtCZ2FpTURGVmZxVEt3Nlhrd1VQRndWN2pTaTVyYms2ajdCejdQWmY4c29tM1FRNk8xLUduSk9aMmcz?oc=5",
+      "publisher": "The Week",
+      "published": "Mon, 23 Nov 2026 17:58:00 GMT",
+      "discovered": "2026-11-29",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "9782ad6311368fb00ecf",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZGVfNU9LYzIxRTVrOGJzNzFTZFhnR2NGbmlSMDBiWHZvUElwb1hvbWVGODRkZDFDemJhTE9QT3VOaVFPd3dBNmpTMlQ2UVNwUl93OXVfeWVJRDh5VG9MUE5kU0pDN2hiSG4ybldtN2E3UlBoTU1OS3MyUTcxNmdkeWhGSHZyTTZzOS11X0QycDA2d1BRcGpPb0NGSzZTOTAzZXpFTXhBSV9sZllQZmViY1BZSU8wVW40?oc=5",
+      "publisher": "NewsViewsPost",
+      "published": "Tue, 24 Nov 2026 07:19:52 GMT",
+      "discovered": "2026-11-29",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
