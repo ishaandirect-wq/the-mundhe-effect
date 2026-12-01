@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-30T13:56:18.475178+00:00",
+  "last_checked": "2026-12-01T21:26:48.561839+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -1259,6 +1259,16 @@
       "publisher": "NewsViewsPost",
       "published": "Tue, 24 Nov 2026 07:19:52 GMT",
       "discovered": "2026-11-29",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "235e6732b61765816042",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkNmaFdjbi1oTHlIYmIwcVVENGJRNXU2SVBRQzlzbUR5X0UwQTBrU2pteDNMa2dLZGVnVzc2VkQ4M3o2T0c4U2VuWDJJU1VsNGxQUlRLcEZkZ09GUGFydVkyWWpIYWhsN3AyUHBXd0x5cm5HdlU3eUZXOWp1cUx2NG1vbzFSZmhBSUlmWDNsYmxDaWNycURpT0R4aXNCaC02eWc4YU5QZ1U?oc=5",
+      "publisher": "Cross Town News",
+      "published": "Tue, 01 Dec 2026 08:09:39 GMT",
+      "discovered": "2026-12-01",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
