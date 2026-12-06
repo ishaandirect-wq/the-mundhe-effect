@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-05T12:12:12.946263+00:00",
+  "last_checked": "2026-12-06T12:08:53.533413+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -1369,6 +1369,96 @@
       "publisher": "Pune Mirror",
       "published": "Sat, 05 Dec 2026 06:32:52 GMT",
       "discovered": "2026-12-05",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "5729fd96d53646b2b48d",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1MxclpqcEpYb0FoR2t1ZW5BWnY4b0JLdGQzS3pIb3NobkFnSlVmejEtYkdCall4aDJMeUQxSDg2Q3hlZWxObTl5U2tmYlZSRTNBRXk2M0U4QkVEUmJISVctZF82NWtubWwwQnVBYnRBYUhpcWlZT3dLV3BUOTFudWQtMDVwejE1STcwUjhNSG1aV1JxZXk4U2ZZX29HUERmc0tZNXl5M1hiOGk4Tzdz0gG2AUFVX3lxTE5jNkdSSkh2X25RUi1LS1doaEpxZ3B0RHdwQ25MSE9VSjQwT001bHRURFlGaHZzc3AtX01ST1JKZlhkWG9aM3NTUkJaT3FoXzlXN0hYaEZoR1BRN3V3T1g5VkdzNExFakRoVHh1NEV6cnhjSWtGTUM1c05EUmFsc3VseXRNdzNNenJ2OGJPek5fdTFhNGM5T1Mxd2xyTXFhelJ3eG9LdGMtMVp2eVZPSy16VzJPRTZB?oc=5",
+      "publisher": "The Indian Express",
+      "published": "Sun, 06 Dec 2026 01:30:35 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "b2bfebd097eb6a274095",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSDJNR1VqWVE1UEVCdGpfNmxqN0VEQmVvcGdHdGctcFVDNGl0UjB6eXNKNUxSYjlxTXdIMjVvd3h2VXdFVjU1Q2l4X2luODI4ZGw5dnVwTzJCS21ZN3RZanRDeDdpamc4YVUwM0RvRXRHcl9mZks0LUVJSktrNDEzSDc1MllHRllNQ2dma0l0c3hhTlM5RmxTejVQWVFibVk2YXZBalpabGRNU2Jfdm5OYlRIeGdDcFNyckZhaHYyRDllaW1BSWpuRmM2RHlJTTdRQW1ycHFnSHJIZENOMF92SlkyOTllNlRQa18tcGlOaGZHWTBmYjRkYzY2QThBMEtyRnfSAYICQVVfeXFMTUgyTUdVallRNVBFQnRqXzZsajdFREJlb3BnR3RnLXBVQzRpdFIwenlzSjVMUmI5cU13SDI1b3d4dlV3RVY1NUNpeF9pbjgyOGRsOXZ1cE8yQkttWTd0WWp0Q3g3aWpnOGFVMDNEb0V0R3JfZmZLNC1FSUpLazQxM0g3NTJZR0ZZTUNnZmtJdHN4YU5TOUZsU3o1UFlRYm1ZNmF2QWpaWmxkTVNiX3ZuTmJUSHhnQ3BTcnJGYWh2MkQ5ZWltQUlqbkZjNkR5SU03UUFtcnBxZ0hySGRDTjBfdkpZMjk5ZTZUUGtfLXBpTmhmR1kwZmI0ZGM2NkE4QTBLckZ3?oc=5",
+      "publisher": "The Times of India",
+      "published": "Sat, 05 Dec 2026 23:27:00 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "d4e9a43a787172f6ba83",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSkdOWHBPaXJRTUwydWNVdGRwWlJSeTluRXNmaVU1ckJGcmljcWttRFhaUDcxQjV3MFBJaFo4cHdHdmoyTEp2S2VZdjdTaXowODJLcngzeUxpVm50RE9zdjFSaWZTdmcyQU84aVlXTmFtcmVULUp5UUhFZzYxTDZqTU1BaXRqc3pWN291ei1Ga3A2RGd3U214akpEZWcwS3lWcmFDZlRRd0w4TlRHaWxvWkkwcFZpRDVNSFRsRXVkZG9mMUJyOTUwWTd1N016cHFaX3czWXZqREd1d3I5NTZGSUZ2bWpnYlVkUlhlRHd2ZDV2RnIyQnQ2RjA3ei00WjAzMWlEMFFCTVZYSkQ1M1RoODg4NjZXbzZSUHMwZkhB0gGeAkFVX3lxTE9KR05YcE9pclFNTDJ1Y1V0ZHBaUlJ5OW5Fc2ZpVTVyQkZyaWNxa21EWFpQNzFCNXcwUEloWjhwd0d2ajJMSnZLZVl2N1NpejA4MktyeDN5TGlWbnRET3N2MVJpZlN2ZzJBTzhpWVdOYW1yZVQtSnlRSEVnNjFMNmpNTUFpdGpzelY3b3V6LUZrcDZEZ3dTbXhqSkRlZzBLeVZyYUNmVFF3TDhOVEdpbG9aSTBwVmlENU1IVGxFdWRkb2YxQnI5NTBZN3U3TXpwcVpfdzNZdmpER3V3cjk1NkZJRnZtamdiVWRSWGVEd3ZkNXZGcjJCdDZGMDd6LTRaMDMxaUQwUUJNVlhKRDUzVGg4ODg2NldvNlJQczBmSEE?oc=5",
+      "publisher": "The Times of India",
+      "published": "Sat, 05 Dec 2026 04:13:00 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "ccbeb6c3ad9ba8422109",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUJQdGpuVTktN3dOS3ZFYl9NV015WWVBWm9tandPT3hfMkpmN2xLV05UTU9WLTNVbDdPSlRaYlJTdmNUeVZjdlpfbHY4YmtvZWx1dTlqOWJoU091Rkw1eU9jOHQ3Z1ZqQnZnVzM0eS01ay1RLV9qMldheG0zMGhqMWZpY2JUU0lRaEdTR190VEl5bUk2U0pPcHJPcjhHUEFLd1JhZXJ6MFB3R3lSSi1VNUh4MHlHd1VwX20wWWRZTUZJS2U4clFaZGF2eXZPdFNSZzdzZE5uUV9sT3JX0gHiAUFVX3lxTFBfdll1RXIyM0pXblMydUo2TGhSZjRfOUQ5UTJzdlViUWI0blhITjdXVTBDYlB4aGF6eW1lRFhoU2FjT2ZnSEhaekRaMV9Md3FkSThSNkFKZDZPWnVJVVlOOFBnMG0wQTRncG5zQ01teE91NWxxR3RQdVJJcTJBYy1RZ21KVzFqZzJYaTF6cGlkLVpmMDhGVnA2bkRHTlZJa0U5YXA3ckl6d0U5bG12UkVPcnM3N3pILUdlN2dlSDZYaFAwcnBtTXdxMzV4ZTZtWUYxSEhaTkpMdXBuY2NrMmVKa2c?oc=5",
+      "publisher": "Free Press Journal",
+      "published": "Sun, 06 Dec 2026 08:19:06 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "17abb7e4a8d3cd282165",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQa21Ea1p1MUlxV0tjYkJTdXppQ0xyX2NySE9UQXVDNG01SUVHYWlBRWZidEFqUV9nT2NWeWdFeDlqTURwQ19VMzJyeXhkbDI0eGN3c3J6aXhpa3p4LXVoV1NVUm9pY09raDVYbjF5a09kWkEwVlJheVZmZkRkVE42TW5zRHhXRzEzZ2IwNnFyaGFsTzJNWFAzRURUTm5Obml1dDNQSnUtOTBla0NHVk9sX1J0NE12TXpyYlp5dHY2My11S19XWTFmMWg2ZUswQW5RMVhrZ0wzNFUxcEFBVU4wcWNVREJYQ3pBRGx2enFfSDZybG5HcEFjUGtzYlNvcW9BYmlIeXBzWWR0d9IBjwJBVV95cUxQMFFrMmhkLTZqa085S0dnU09USGtZWFY5WDJDTFJKNGIwYnJkc0pMVV9HSVJvT3J2Z0Z1S01BenBXU21zclBJam9hM1ZnV2t6VW5jRXd0b1kwcFdJSTdWSmtmdmgtUkp1T080WEVGbFVwQ3BSNF81WVFlXzNJWWJpSVdSRmF4YWZnMDh1QnZYSVI1QWpJaVExdlN4eU1ySjlvakdEazY2QkpmOEFxbXIzU1BIRGFtc0tEa0swM1N0YWFzd0RQTmtncHBPZUhDdnR4QmdNb0pLUlZ4MF84NUdWVGt0WklWRkg4elVVZWRCZzhybDNXN3l5Q1dTb2c2QmFZMTJldkFMQXNqYjY3VjJz?oc=5",
+      "publisher": "Free Press Journal",
+      "published": "Sun, 06 Dec 2026 09:23:00 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "7a8388b4500f4f4ee1b0",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPc1NOUktDNGJVa09NOVkwV01QTHVnV0hta2FibUp4QTFHLWtuZFdHdmd2cGhKem1Dc1I3aXByd3BCaG0tREVVUVVJYW4ya2xvUEFUYlRteGZfbFZQWnlEeEoyWkRFVTY3RXU1N1diTmkzQkNOU2tRazhKcTdPd2w3NUNKWWxmemY2bDMzUDc5b185ZGJ3d2dpcHJQWUk4ZkI1emVISm9raXVJSTFGQlRRX0V4SkY5RFFNdWozdU84UEpYZmVza1NKQ01SMDNEUkJId0pPZVpVcmh6a0dWY2NSN2RmVTU0Q2luSWFvaDM4TVN4UWZPMnN6emdaZk9mLWRB0gGGAkFVX3lxTE1hQ3IyWmFTRHdVM0x0Z3FLczlaZXMwdFZLWl9OQXROZ1o4RldZWXRpU3pXWU1lYU1jZmVfZHgxQkZmcTZZTThxbnhrdlZXV2NjdzhFLTlPVnZlZnA1d0VTYnZCQ3Z4RUF4dGt0cktkSWF2NWNZbkYtX0NzbE5zRGxFcXdkSnlxRlFrRXVUS2MwZUcxWVRpQW9iemV4cXg2c1I2eW9MdVBnaUxmeWx6Z3lHN3V0MnBuQnN2V3U0NHhCT3ZqNEpZYVI3dVNBX2JfUUswZXloQ3BkdmJlVGVYdjFzdzVWa1R5dG9TVVY1SC1RVUtaZGduTVFaY1JTTTVaRHBfZl9mbGc?oc=5",
+      "publisher": "The Statesman",
+      "published": "Sat, 05 Dec 2026 16:15:00 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "20c444cfa897fc3820f9",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nRWxsR2lUVXRnbjRrQ3hlZ2c3NlFtZGY4Z2prc2NSSWMtOXFwcXJETnRURzgyMkNBT3RaOHlrUThuWFgtUl9RRzZxaVdnQ3Zsa3dRZURiTjVuak92QnZwRlBZV2ktM1pqSTh6TER0S1JfS3hBVlNzVWJn?oc=5",
+      "publisher": "urbanacres.in",
+      "published": "Sat, 05 Dec 2026 15:54:07 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "4ac0b79f1ecb9cf02eb7",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmpqbnR3aUpTQXRoemt5Y2JrNUNNOVZsRjBsVlkwckFKR2RfeE1jaWQyVnpjbmw0M2NlWlRGLW5nUzRqcHpTVVg0TEVJVEJuVDhPVl9TQllmNWtXUFhLSUM3MmFyWFRWUzVIdXVac1Fmamw3cVUyNUxiMVoxT2l2VkFIc2NEOWNvTklIZXlCYzBCbEM5TVZnT2pRYU1FbmluWEE1RS1tMUtpTGtxOS12M3Q4bU1pQXl2WWRzR2pyMU5pYnlQdW1SZ2tpelowb25TMUFDbF9pMGR3UQ?oc=5",
+      "publisher": "Oneindia",
+      "published": "Sun, 06 Dec 2026 05:10:09 GMT",
+      "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "c2d35cad688561071e46",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGxFRDdlQlh2bWhPUkNqRkF2ODJIbjhEeDBTT1Z6eDREa3ljZXZhOXl5NGttSnJ2X0xvSUlpWDZQd3lVYTgwUWxyMklZUnFrLTdpbloxdHk4OFdyb0tXYWRLVjJsX2h2elpDbVJyOEZkejZLLUpEdkRFbXdDd052T05PaFNGQkdqbzN4UFJxWkFhYkhBZk80WThPVzR2MExtalVDZXliMlNVa2daLTJjdF9XUUNsVlBjd0FDUWJrSHlIVEljTGV6TFYzOURmSmx2dTlERnZhTk5WQQ?oc=5",
+      "publisher": "PUNE PULSE",
+      "published": "Sat, 05 Dec 2026 04:16:41 GMT",
+      "discovered": "2026-12-06",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
