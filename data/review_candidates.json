@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06T12:08:53.533413+00:00",
+  "last_checked": "2026-12-07T13:45:11.761287+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -1459,6 +1459,46 @@
       "publisher": "PUNE PULSE",
       "published": "Sat, 05 Dec 2026 04:16:41 GMT",
       "discovered": "2026-12-06",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "2fafb41aeb1c1dd44bf9",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFpvdUQ4YjhHZGRHRDJUVGhuQi01bnU2VXhIMXU0YjNwQlRKMXU0Yms3X1RlVFRlWGpLV2tncGJWWk9rdDh6bE9Jb1d4eUY1SmVqYlhFTzBVSGNfWlJfZlJneF9YVTd4dkNRTkZ2NXdjUTVLTGUwSVNYcktGM0loeDNoaThjYXUxaXlfd29XRUxUMWRka2x4bU5oUEVqeHN4Zy1lRjRKUGJjNmQ1S3pHY056ZHc4RkZhQW51NVJlQ1U0QjhwcEHSAcsBQVVfeXFMTjhNeGVfdi1SYjV1UWZsN1dCLVhucE4ySTRCS3I5TTA3eG1ZMEh1Z0M4N2dyY084eDlnemFtSl90ZGVDY0xlcmtkaHBiMEdxc0FoU040VVg4eTc1VUdSVlhZVVpJcW0zaHEyNFJaS3hvTDQ2X3Y3bDdQV3JFaEo2R3pYS2w5SkdPSEZOUkc5NGlIQXV4bF9hQnVHRWJkOGl4Sl9ZTENwM210UERROEZwYktXYTg2LWdOLW9kN2YxMUdPUE5uS045VExxc0E?oc=5",
+      "publisher": "Bhaskar English",
+      "published": "Sun, 06 Dec 2026 23:30:00 GMT",
+      "discovered": "2026-12-07",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "9298dcdda061daf7ebc0",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3M0OVp5bzZxV2wxR1VRMUhDc192STJiM19ydmJLdjhoQ1hoVmtqYWR6SE1uMDZ3R3V2YVpmS1pTbnk0cEZLUWhEUnJGNFA2ZzRkZ1NrVEZRR0FERHRPYzJicGRJby1Cd3pKbWhqTzN4ZUEyQk9rZmVKb0FEbmd5eG03Z29vbTlMU1NZR2drZ09hdllMYS16YXZ6Z2QxOVN6OFdSS3VLdmw5d0RBV2FDZmRpaVpBbWRRX2RaeWdBWnlfSUpfYjMxVVFaa2k4bEXSAdQBQVVfeXFMT2xkN3JmQVZXVkVNNkF4Wlo3aVRVeEdSU0lBZWxzQkREbDQ4ZEdkZmlFOUg2MWtiTlBOWnhMMVU3LUJ1QTNwRGxhNThZeW5vdXhBSGxEa0VFcTRNa3I5c3VoaG04ZTRBMmd1cy0zdllSOEtSRDJLQWd4ak5SMVg0eThPTzI4Z0VpTXdVQ2xCTGliOVZ2UmVKOUxBcXVaR2pOWk91MjFDcmNFdE00U3ptN0IzN1pDY1RpeWhacTRIWUF4QUFCZDZNbTU3OVdjME9IbnVMZGE?oc=5",
+      "publisher": "Times Now",
+      "published": "Mon, 07 Dec 2026 10:35:33 GMT",
+      "discovered": "2026-12-07",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "9e9f4dbfb589259eb081",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbl9xdWxMdDhfYVJlV0dzallyLUFFN0hla09wQ1Z3Vmp4RTJjRHA3elpZbm0wUUtjZXNXZDcyV1lnVDMzcEh2cjdnWHlQOG1EWFJTVVFIVXRHRi1BRnNJaVFlSjE0X0liRlc3NUJIOWNNWDF1ZTAyYnJkdlhEVlhRaFlsWHBMM1dGOTlCQTdfTG9sQTU5c0l3?oc=5",
+      "publisher": "Sprouts News",
+      "published": "Mon, 07 Dec 2026 05:30:11 GMT",
+      "discovered": "2026-12-07",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "f39dedaf5b640e0726b3",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeW9mS29wS1haZW1hdXdGZTVoYXNmWWJwQll3YVZSNzRMYTludENnLUNkbW5ESjkzY0xLS3REemM1Nk1TZHp5ZEZYVGxsMnRyUEVycnhFY01LWlFMZThISWk3cTlHUXlqOG5vS2ZIZ2V1blh2dmVzZ3MtVkRqUGlGSHpvNDBfYTVUODIwNGlIVk1FbzRRWUlYZDlZcHlDYWZnaU1IVnMzVk9yQnJfMzNGYWdZUUQtQi1sNVNBaW5Ca1gzTG1pdzl6b01iT1RaODdTS1p6c0JSYlRCeDVGWV9wQWxKdDE1cEMzWGtQS2Jsb9IB9AFBVV95cUxQTnpNS2xISDNLRUUtMTUtZkJGSkE2bGJhWE5LWi1jOGtUVXIxSzRuY29sSnVIcmEyUXg3M2FUU3lPcjlLTmg4Zmo5bWZReVNjZ1c4QWhYQTltMEUzTW9Tb0twRks2VXFDN2xVMnF6NW1YQTNBWVg4T01nTS1waEVUNnQ3N3lJRUViVGVZcmdpQ21wdVFEN3RCVHpTQ3dfdGRSbDA4UEpnblNvbEMtLWx3NUNHcm9pN19lTkhwdDh5cVc1clVzRE95RWlvZW5pMjdyQ0Y1RHdQZkZwWWJjQW5rdjlHRHRaMWtKVXY3a1B1S3NuSENC?oc=5",
+      "publisher": "News18",
+      "published": "Mon, 07 Dec 2026 07:44:01 GMT",
+      "discovered": "2026-12-07",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
