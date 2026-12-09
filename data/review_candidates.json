@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08T14:37:59.451150+00:00",
+  "last_checked": "2026-12-09T16:57:18.438967+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -1499,6 +1499,26 @@
       "publisher": "News18",
       "published": "Mon, 07 Dec 2026 07:44:01 GMT",
       "discovered": "2026-12-07",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "4cc1ebb0fbabc87f61c1",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlU1aG5tU2xkcjNZeWhxMFhOWWZWSU1mVnI1QVlLM19FZ0dUazNvU2xLY0dmYjN1N3Z0YmZUWkpzQ1FWM2dFX3FRU2dxNmNGUEozNWZEUUM0QVN2MFVGWi1vamcxY1ZSbTBrblJCaDZCUDlHQi1FVkFnakI1WlRxY084N0p0Nnh3UHB0cXNQTlIwelo4Q0l4clc2TWVna0w2SXQ3bnA2UEFuNmNZVkE?oc=5",
+      "publisher": "G Plus News",
+      "published": "Tue, 08 Dec 2026 05:33:42 GMT",
+      "discovered": "2026-12-09",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "5f77bec057d4fc43bec5",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XRDVCWHliYS1HVktkZk5ZcFl4dWFMc0E3b08wQkRHUndaeHVmSHRRd05FNWZ6dHZhRjBCZ0hTYm1NUWpyeWZnbWJrUHY2S3VkTGctazlHTmZwZnluN2NqWHEzTDhNVTV4bTRNZjRkTGlIcWM0bWRraw?oc=5",
+      "publisher": "Urban Acres",
+      "published": "Tue, 08 Dec 2026 16:42:28 GMT",
+      "discovered": "2026-12-09",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
