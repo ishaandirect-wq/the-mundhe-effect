@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-12T18:29:12.979773+00:00",
+  "last_checked": "2026-12-13T17:57:57.726061+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2079,6 +2079,16 @@
       "publisher": "India's News.Net",
       "published": "Sat, 12 Dec 2026 07:01:00 GMT",
       "discovered": "2026-12-12",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "aae8431bba7efb4cc4a7",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUjVKQ3BNTUg0X21RVmsyMEZnY0JUaFdJYTBEM2pGNEFDSHM2NDgtM2haSmszbjBwMjk5SWd2VGVtTHlqZ3VPOWVBeFA2ZmdzbDg2eHhEb3VWVDkydHdUYWozdnZISkw3YVFBRmxFdjVzeHJBMWtTNXEwUTloWjhJNnFzdW81LUJJdHpnY29HcUotSGRHUGxPakFiTU5EV3hubm4xWnJWYlpSSDc5QjdOeFNYcnl3dUlsSzNlYzdzQWRqc0h6Z09vRFBLQURaVS1RSXNxQUh0U01IMWxqRVBUTlV2YXhEaUNqbzhURTVDT0xCa19wbnJTYXdDSFZ0clBa0gGGAkFVX3lxTE5RSVBvcGRZMlNqQ1h4aDFWY0pRQXZBcjlZTC1ySkJxUUl5Z2FueWUyYzlwOGNhTlpiX1JzOFlBR1hZQ2ZUcFRTenRuM2p6SzNLa24xMGNwRDBNcnhvcGE5NDhsVTQ5S3c0bjJtYUJ1d3V1Nm1SOHVldGU4dV9NcllwbnZLWTNuenVBOE5yNTRMYzBHeWEtSzZVcDhQVXI2dEs3eHItSDFoQlVVeUVFWjZUbEFqMzRKZWNRNnhfMFhadmhZTUlGYVVYT1BZczFBTWl0cThBclh6Znp0Mno4dWM2ajVBaC0yOV9GeU8wZGZYZDFkMzVhY1VfTGpBT2RmSXBzWWoyckE?oc=5",
+      "publisher": "Free Press Journal",
+      "published": "Sat, 12 Dec 2026 03:30:00 GMT",
+      "discovered": "2026-12-13",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
