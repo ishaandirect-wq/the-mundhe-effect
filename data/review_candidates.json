@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-15T23:22:59.945642+00:00",
+  "last_checked": "2026-12-16T14:33:46.474085+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2339,6 +2339,26 @@
       "publisher": "The Times of India",
       "published": "Fri, 11 Dec 2026 01:28:00 GMT",
       "discovered": "2026-12-15",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "98e363c111ec9a735e3b",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdLd3RYLWNDQU9rX0ZUTWg3N2c4Vkhwd242SnU4YWg4SXlVR3ZtN0JxUEN5bUpxbG9pbDcyRlhuejNDR3FsakNrOTgwbGdCbmdoMkNXdm03bEVYOFhEOXRLV1pENDNDMWtDSHdmMG96Unc0MUNfWXkyVVpPS0MzVzg4ZXNmLS1IaC1jQ2ppVW93NkFtcWloczZpMG9nZVNFWjkzTkJn?oc=5",
+      "publisher": "The News Mill",
+      "published": "Mon, 14 Dec 2026 08:03:44 GMT",
+      "discovered": "2026-12-16",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "ef2ab55b8c8f520f9bea",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM1pwQmlKN3hITW5ydWtrazRtMm1TWEVaUXFSdmVpM3kyV1FDUlMyT2t1T3B0WlFLTEdhUEc3Y0dHdUV0dzFBSjFPMEtwZ3RBb2FXS2g0UHloMnVXY19oUXhDRVF4alRkSXdTdXlnUzdLY0tEZEFBQXFyM1hQLXFBaEZvQ0x1UTRCZ2hqTTRBYjRXU0VvSU5GQjJOWTNDa2dTSVA1UzNDTjFRd0RTRHVYMHp4QXlhMU54bnhGZnJXWWV6N2oxZzVWeV9OMHlCRnlBUkJseXZwU2FvYTdzMnB1SWZ4VWlwQ1E?oc=5",
+      "publisher": "The Times of India",
+      "published": "Sat, 12 Dec 2026 01:54:00 GMT",
+      "discovered": "2026-12-16",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
