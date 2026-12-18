@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T10:01:22.172927+00:00",
+  "last_checked": "2026-12-18T09:48:53.703299+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2369,6 +2369,36 @@
       "publisher": "The Times of India",
       "published": "Sat, 12 Dec 2026 01:54:00 GMT",
       "discovered": "2026-12-17",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "b00d3ab6771780a77b6c",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQU1oNTgtNVZYOEhMbXFfYUUweFgteHZxNi02eWtTUk9PZUpmNjFiV0ZsS0JCQUdpWEhjUF9EQ2Exbi1hSWxxVG0wcU9fQng5WVdqVUc0Zkc1T0FzQ3JnZWM1cXVVM2JCdElQaW9DRW16MnQyam1RcWhRaUQ1QTFjUXJYRVJiYW9QcWlha19IT2NNVFRrdDBDUkZQTU1MYTB2bGpCMzRIeVprbmxsSUxnRA?oc=5",
+      "publisher": "Awaz The Voice",
+      "published": "Mon, 14 Dec 2026 07:54:08 GMT",
+      "discovered": "2026-12-18",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "fa39a45f4d833ef683ac",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDFaU1I4VGtXZ0RvZjdFQklxX0tNM1B1YU04aTVqZjhwVUFnTmFhWjZRZVltVFFNQ1hPa2RXUTFLTUgtdkU0ajcwT0cxcU54UFZrNzZXTVdzYnpPbEJTTVBsM1AyQ2U1ZWM0NG5xVXlNSWduRTJsd0M1STQ1Q3FxTTdUaXNya2tRRkN2NFVfeUtKZWY2WTRMVUtMNDNOa3MtLWtYTTVOQlJSS3VoTzVOMGNDUF9LZWpLZGoweFFhWDRGRTcxVS1sN2xQVUhscmliVEHSAdgBQVVfeXFMTTFVdG9DdE9YOVJqNEZveGw4cGFwR3dHTW9DS3NPN0w1VW1CNkdQc01rWTZyQkZPVTN2aEdWenZFZzRzeWJDSEVGR0FDSU5IVGtBQlp6RmlXWXRZY3NGZVVUYkMyTzRtcjh5RzJqdGlMUWFsZ0h1YVdqMlZoOEY2Y0NZT1lnbVFNYXRYQi1IOGxlMl9lVG9xMWlsaUlxNkRscWJGYXNSMGROTTgxcmZXc1pzU1hIVlhTUDZ1emlYMnJBWTJVWDhHU2Jsc1VJeFFoYzdGZmdtZTdG?oc=5",
+      "publisher": "The Hindu",
+      "published": "Sat, 12 Dec 2026 03:11:50 GMT",
+      "discovered": "2026-12-18",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "5744bfce87259900d073",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZDM1YnNlRFdabXhNTkpyQ2ZKSmdjaTdwQ2VTOWpXX2E4cXc0X2tLUkQ3dnEtTDdqaEFGeVo1NnFBd0dGQWFURlByNkRSRlBabmd0aWdGS3UyQUw4RmZtY1dyREl0Qmc1MkJPcGdldGJxZnFzSlVoZ3ZDT3BfcnVONXlCOFpqYUJabXltd3FPLUYxQQ?oc=5",
+      "publisher": "News18 Marathi",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "discovered": "2026-12-18",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
