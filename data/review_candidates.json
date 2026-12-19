@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T09:48:53.703299+00:00",
+  "last_checked": "2026-12-19T09:23:13.366367+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2399,6 +2399,36 @@
       "publisher": "News18 Marathi",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
       "discovered": "2026-12-18",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "61f87094e53a7a04a999",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX3V4aEhZXzA4WkZoTHlvM3IzTUc2SzRuYWpGeTk5cElEQWduMmRCNmpQTlZqUDFGZ1JMNGtzdTlEbUdiTVNjaW9SVnBRbGN6UkNMQnFtbVJtaGRPcUYzbkFrUkctemJzdjQzUDRPN2xDSm1IdG11LVE1SWlJOUxLOHF4QWJLRVEyeFMzWmc5M2pOTWwtejhienpMS2RCaE5DUnJXLTNFMDBoX25Sb3QzM1pUd3pfVUZPbm5yYl84MzRfaGp3SUxOSUwzNDc4SndOc1Fhb192RFYzcmZtekNVcUJUcTIyZVk?oc=5",
+      "publisher": "News18",
+      "published": "Sat, 19 Dec 2026 07:42:53 GMT",
+      "discovered": "2026-12-19",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "c7bd459601a3bf8af361",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3dhd2dzYmY3cVk5WllCLTRxdXI2UlZRaVlqTjF6U0RhQTZQaTBOQVVvZFZLQUk5aElCVm9TY1RpSmpzYjlJYVAwNzBsYmxTNl9wWVJfelpBUnREVFBFNFNTeEZOSTQ2QW1abmpmdnhHZGRzS1ZTR1BLRS1IMmNmN1lHWk9YOGdiZ0d4bVJJTTF1UkpKWnBTN3VxNU9qZFZremdjWlg1M2tkMHRDYlpMZHQxa0tab0FFLUljR3lDVUtpMGhkckdqOTdOSFJCcExPTzg5Szhn?oc=5",
+      "publisher": "NDTV Profit",
+      "published": "Fri, 18 Dec 2026 14:41:01 GMT",
+      "discovered": "2026-12-19",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "4b830a83d5c5b526af00",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDJlNDB1VTA5ZjA4eUtvMFF3RjhWeE9IVTkyR0ZtYUQxSmFpQXNMTlBYMVo4c2UtM09FN0x3X1RTOWF4aVJoaEVxd2tPZlBTcm1CbkpsQTkweC13TE40NlRveXNfRVJ5OVZDSGFuYnRpWTNHUjE5YVZOWWRhR2pGT1d1S0diUTB2QXJPdU9GTUNCTEFpdlZfdGFtSlJlcTlRRl9VYUE4dVMxMWJlbzRMNGV6b2NuRjVpUm1zX3dzbl9tVkIzN2k0QTBzaTAtTXFFSkFzeTBwdjNKZXdXamfSAeMBQVVfeXFMUHItbHB5aS0xQXFmQnVtTDJzWjhBOW1OemcwUkh0OGtsNC1kbU9KcmpaZS1VZXhrRDN0dTRUV0tqdXZFVDdOdVMyaWctUWZiWWpwc2ktQlJhb0U2SzNydDEtMU5DSC1KOVdUWmpONi1aUGdxRHp3WFp2SnRjWE9WMlJjMEJ5NGh4b1IyeXZDb3ZZeUIyQW9tMHkzUnNGMjZaZGEwYk1NSFE2a1FnUlA5NWhaTURpZnh3YlZmZUxRZkZuYUdrbXFFVmxLd1JGbk14UktlSXBzNF8xdzRJc20ybDFMNWc?oc=5",
+      "publisher": "News18",
+      "published": "Fri, 18 Dec 2026 16:32:54 GMT",
+      "discovered": "2026-12-19",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
