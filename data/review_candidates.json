@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-19T09:23:13.366367+00:00",
+  "last_checked": "2026-12-20T09:31:51.011008+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2429,6 +2429,36 @@
       "publisher": "News18",
       "published": "Fri, 18 Dec 2026 16:32:54 GMT",
       "discovered": "2026-12-19",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "5cf49ac44a2dab32d741",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWW10dnl2ZHhJcmVVckNMV2dKNkRDREQ4Uy0wVTJQUU8yMDBMSUg4cHQzbnVUXzBHQ1QwV1loYy0wUzV2QzJTS2tJcDhKaTFhTVViczRtN21DNVpuT3N4WnMwQXVrQmNDTDhtRWxFOE5lZENxVmV0UzBjQnVxNS1Vd3hWOXZqUS1YM0FobGNYTUtreDFSa2w4QXlKTFl3QlVISHRr0gGrAUFVX3lxTE1DUmwxcG1xeDE4RW9vLWcxUk9CaGhYaGNhMmpYcUFJWTA1dDYtcUt0TFdXSWZpR21YWDYyeVo4elNrMHA1LW1GN3VKa3JEOUp4UFRKSlNuV0dwNVpsa1g3YkZ4Uk4xT0hoQk8xNkhXejdqYl9rR2VRczlTSjctZEttRmhPTTlBSmlubkR5VWs2NGlNeFFjU0Y2MU1jQktkeW9ucWpaVHhQNjhObw?oc=5",
+      "publisher": "NDTV",
+      "published": "Fri, 18 Dec 2026 15:45:45 GMT",
+      "discovered": "2026-12-20",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "eb1a010aed23a1f89258",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcFZOc1o1WmVzX2tCSG9DakFHT0lzZWlKdjZldjFTZHBlbFNwVjF6NGhhNnk3VmZRQWVNM19iUWdYUFVrSmhwODR1WWlyRVE4SklSM2ZFdk5PUTlYczhqS3c3VEl1NkNVX3FxUzVsZ0RlMVBJZTRZbG1xY3JVTWlySkJvVkhzb0ZwZXliY3BBcDFvTnA0ZXVPYVhTLVVvcF9qSEZnY2V0Sk1sQjh2ZW8xYmFmcThsTVNNWHlsYTJpQkFicElnOWR3dmVVM2VTcGlxbUhya3Zhb0Q1Z9IB4AFBVV95cUxQZUpMWktGX0ZuYlpGS0phTnFLcHdvRDV0VnFqdXR2RzN3YU1GbG9neE5fSVV1cDkyaDY1cHdfbHdoVFFzSmFJR1BabWpVa2JEbXRTWHFWWUVNSEdqQXJ6VXB2VkxyNWFCVkVqV2FuenFjOXFselItbXBxSkk5NDl4OFVySHdrN3VfSkIyTXVFTXNqaEltV3A0NVFOWkRsd0Y4SWpiMzZ5ZnVEU0s5UnA5QzB3OHRBY0NWTGxBaE9lM0thZVFVMnBqWUt5NlJYNURHNHVBSlAxOEtBYlRSbVY1Yw?oc=5",
+      "publisher": "The Hindu",
+      "published": "Sat, 19 Dec 2026 05:45:11 GMT",
+      "discovered": "2026-12-20",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "b0ffdaa06d920b5982d6",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONC1iVm05VHlnSm9LcXNTWmdoVUg5c3JJbHI1eHpLS3FkSGFMUXVpRzhJYXF5VDVDTVZRREVGZUtkSXFweDhGSEFaRW9DZHV2OG1IMlEwNkVlWlA0dEwxVUx5ZG1yVkpvb1FiZ3plWTktckwyUHh6TGtLNnZXcW5pS0szNUYzc0luSTBramt5cVF6aWllS2x5Mi1nbVF0MXJxYzNhQzZwYlE3cXhDNG0wSk0tMmNxblI5VVFLSTdaMDJ2d9IBxwFBVV95cUxOTkxvSkZRTnZoV0dBNXJxT1Y4TEdtRFRKRWl0dTBfMkhKMXVUS1NEVHctNTVqa1ExWkloeG5jNFhPa1B6WkRmV3JHcGJTSm94THB3VE5iZVdodWdCYWR1b0xOdVJWUjg2OVBCZ1d0a0dLaEFPU1BhNzQ3QUktT1NjWHVrbHNJenBDOUd3Z2tLUnU5R29kSHl1RExYcTZCWGxJRlJpVkw4d29ueC1DU283T0NPZXpsV2htSUFYQWlJYmY4a0dUeFVN?oc=5",
+      "publisher": "Free Press Journal",
+      "published": "Sun, 13 Dec 2026 09:57:40 GMT",
+      "discovered": "2026-12-20",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
