@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T09:31:51.011008+00:00",
+  "last_checked": "2026-12-21T10:49:06.875359+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2459,6 +2459,26 @@
       "publisher": "Free Press Journal",
       "published": "Sun, 13 Dec 2026 09:57:40 GMT",
       "discovered": "2026-12-20",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "6e234157540d93581e32",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVDJRdG9kSGM2NEl3bEtELVljMGFYeXN6bm9vMHJRNklVU3ZpQzlOaXFzR1ZCZVRxc211UnVUVEc1OFhMTUJYWEdUNm9ObmI3bnFEMk9wSHo3YlJNQklrZ3RoUjlscUE1c1RYSF9NazBSTlpTekRiMTc2NWlRNkwyWnN5SE5uY040UGJQUWYyME5uTGxjWXN6Q3I1TlBxcGFKX1Vsc3I3dmJUTng1ZHZ2aUhWN203aHZNR1lKeHdoT1MweS1RQ1o5ZF9tS2w3U0R5WGJVSks1V1poQUp1d2kyckJQazhQTGlCVjVZSFBlWlREdWwwTEpN0gH8AUFVX3lxTE9aRVZsWDgxM3FweEZ0WmZUYWRjbjNHLU1LeVRPMjVpQzBqQmV6M0FyX1RhZVB5LXpqdHJxUmxHNy1paUZXMldvR3dCRDViYkJlYWNDNTN6VTlMSGllQ2hHN3RTcVZNcURWUkxodFZXb09Ia0Z4UWZWTnFUb2I1enBrcTdxYnFjVjZoMTdHQ2pDOW11alhaWmllbklFc0NHTHZ5dWhGdjFuTVNIZnRsV1lVazhOZVE5Zy1VSFRwenRibE8yNExzM3EzYkt3U0xGRnJOWE15c1FlZE9weEd2YTBuRFdZaXg4Y1ZrZ3luaXNkTVViOG9iUzJGY2E0ZQ?oc=5",
+      "publisher": "News18",
+      "published": "Sun, 20 Dec 2026 11:46:11 GMT",
+      "discovered": "2026-12-21",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "856f134732452b9fbb4d",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Ra0JIc3pTRjV3SldhblprRU1kUnhfb25wWjF1ZFN2a0NHX2pOZU10NEJmZ2RQVkRzVExv?oc=5",
+      "publisher": "Howl.link",
+      "published": "Sat, 19 Dec 2026 13:03:42 GMT",
+      "discovered": "2026-12-21",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
