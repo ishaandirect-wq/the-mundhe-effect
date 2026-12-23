@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-22T10:26:20.302224+00:00",
+  "last_checked": "2026-12-23T10:22:00.833336+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2549,6 +2549,26 @@
       "publisher": "Instagram",
       "published": "Tue, 22 Dec 2026 09:12:23 GMT",
       "discovered": "2026-12-22",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "33d4668733f695fd517d",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQejFvUWVUdlRLX0gwMFNaVGhURW9UVWloakE3eUxRUTJPT2lQZEFCSEt6WUxmVFAtTWZGSExzZ1ctRzgtSkNUZkJ5Rzc5b2JJYVBwSzUwU2tqSENDaF80UmZUdlZjSm5TZjdRVE9nelJHX0VDU1lmYmZfbWgtcmRVZDFSSHJNdktZQm0zM1BDNG9ocW5nTzVudm1uOGFubDBDNm0tZ05Ia1BNR2JsV3BFYWowRGF3T0dpbkxKd3JZaHB3Tkp1ZEdGbmNGeE5mSWpQQ3FSbzdmV0NUZm9n?oc=5",
+      "publisher": "Mid-Day",
+      "published": "Sat, 19 Dec 2026 02:26:00 GMT",
+      "discovered": "2026-12-23",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "2403441128413c174917",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVc2NFFnNS1uRF9BU3FpT0lsUkZCUVRINTNRcE9Ua1gxX3F3QjZnQUNZTjRYbEM3SFRFWDV2VmhuRnJXSEtOVG8zaUlqYmFnMHgwR2NzU21UenZYeFFHRmQxa2o5UjNMQ3RwUE5ibVlmX1ltTmMtOWJlSHhmaURPQXRnTllsd3VtTUMxYnoyeDQ1cnRTZjJkOUowbWdnRTRyNXVKemdlZWtvU2tmNm84VDYzYU9sQdIBuwFBVV95cUxOMjdabVlKdmNhTEdVWmxBZmU3UXk5QXN6TFZrUENSYWdPZ25GcVU3MmIyaF9xSkt2N2t6Sm1mcXI2MWwzdWhQLWFBTDA5VEttdUVNT19XVy1PLUZ4M3BmdG5QWU5nVjVqR1JESVlKUmRIVFZ2OWpNem91QllOOGNxZDFRbmZQdXJQM2NheVlXNnlkU0xvU1p6WWVjclJycVIyQWxEazMwcnhBZDVObVVoc253Q0EtWDFBNjBn?oc=5",
+      "publisher": "Free Press Journal",
+      "published": "Tue, 22 Dec 2026 10:10:39 GMT",
+      "discovered": "2026-12-23",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
