@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-24T10:36:55.641329+00:00",
+  "last_checked": "2026-12-25T10:45:20.274640+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2669,6 +2669,36 @@
       "publisher": "Free Press Journal",
       "published": "Mon, 21 Dec 2026 17:51:22 GMT",
       "discovered": "2026-12-24",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "2f4f92ba174880553dd6",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0ZTZVgxRTRGdzRTa1VHcWlOMTRsaFdsMU9fWlBmbUZmTS1HS3VNQWdnLVd0dVROWmdLY0IwVW94dVZCX0xhZTQwdEM4QzBneWNPeHRVZmRjTGM4ZHVPRlV3Y0dsOFBLbVZhNHNnMzZpLTZUQks3VUFZNG81cElxaDNnY3JFMi1UcHoyUm5DLXJzMXhVd3hPQjVsM3BmbXBBWlRyTlUzRFEtSnRNN0Vjb29BUEhDNUo3TXVDMUN30gHDAUFVX3lxTE9xNEktRnY1STFZWmJKNGdrcXJsdXQxNGtlTGZmcmUtT1N0Zm1VSk9SLTJ5ajhJQlRHNjBha2dPY3EtWm1IN1Qyd1A1NTRuaHZRUmwyeG9vSXExQm5xUmFUb21ia1B5bG5EemlGcHFYZE1PRENEQlE3VTZuYTZjalVwX1FnRUxGVVNvUDM0UmVESWtmemZXOGliUUFMMklNWUM4azA4VTQ0TUJ4b3UydGxnS1Z3cXFuNUFjWGY1c0NIOWZETQ?oc=5",
+      "publisher": "India Today",
+      "published": "Wed, 23 Dec 2026 16:49:17 GMT",
+      "discovered": "2026-12-25",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "15e54ba6f080db7fbccf",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0ZhdEJvZHhYc3FLWlQtU0dRbnJWR0VWVG5wMlBmdHpyakRtMk5XWEdONllFTlNGTnhib2FYSXdXejJnSmJxVnFXMjBvN1hxcWtjbThYU1BaNk0wNzhvY2NKTDk1eExrQ1hROTBrQVp5cDZ3bldWSzBrS21RSEZKb2pLWHRlU2tJYnhUVkczdDJHRzAtSmJXX3ZTNWRfREpoTUhOaXR4ak1Cc1RHYkNVN1lUTDJ5TkpMUDRkRDJNcjZDMlZ4czQteHBMOWhEd25rX21IYTNud0hiR1FPVlRsRdIB4AFBVV95cUxNb0ZhdEJvZHhYc3FLWlQtU0dRbnJWR0VWVG5wMlBmdHpyakRtMk5XWEdONllFTlNGTnhib2FYSXdXejJnSmJxVnFXMjBvN1hxcWtjbThYU1BaNk0wNzhvY2NKTDk1eExrQ1hROTBrQVp5cDZ3bldWSzBrS21RSEZKb2pLWHRlU2tJYnhUVkczdDJHRzAtSmJXX3ZTNWRfREpoTUhOaXR4ak1Cc1RHYkNVN1lUTDJ5TkpMUDRkRDJNcjZDMlZ4czQteHBMOWhEd25rX21IYTNud0hiR1FPVlRsRQ?oc=5",
+      "publisher": "India Today",
+      "published": "Mon, 21 Dec 2026 21:16:23 GMT",
+      "discovered": "2026-12-25",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "962b936bc9102f689f76",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDJlNDB1VTA5ZjA4eUtvMFF3RjhWeE9IVTkyR0ZtYUQxSmFpQXNMTlBYMVo4c2UtM09FN0x3X1RTOWF4aVJoaEVxd2tPZlBTcm1CbkpsQTkweC13TE40NlRveXNfRVJ5OVZDSGFuYnRpWTNHUjE5YVZOWWRhR2pGT1d1S0diUTB2QXJPdU9GTUNCTEFpdlZfdGFtSlJlcTlRRl9VYUE4dVMxMWJlbzRMNGV6b2NuRjVpUm1zX3dzbl9tVkIzN2k0QTBzaTAtTXFFSkFzeTBwdjNKZXdXamc?oc=5",
+      "publisher": "News18",
+      "published": "Fri, 18 Dec 2026 16:32:54 GMT",
+      "discovered": "2026-12-25",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
