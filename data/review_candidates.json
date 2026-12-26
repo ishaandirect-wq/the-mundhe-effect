@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-25T10:45:20.274640+00:00",
+  "last_checked": "2026-12-26T10:15:00.253774+00:00",
   "warnings": [],
   "candidates": [
     {
@@ -2699,6 +2699,26 @@
       "publisher": "News18",
       "published": "Fri, 18 Dec 2026 16:32:54 GMT",
       "discovered": "2026-12-25",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "24a4065362eddcae3ed8",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGN3RVZsVVdPVENhc3V2QXZ4WmRkZDBtYnZ1MEVRckNOZHEzcnpJVFhaajV0d28xREpEQkRNcC1GN3Vtam5ZenlTM0Ffb3pXZTRCeFFpdWFINnF2cnNSY1VLRTlWZktBLW9BWTBuQ3VsM3VOekxuLUQ2alBWRWhlbUMxUWFjaGRxelpSSi1idlo5ZUptXzdN0gGcAUFVX3lxTE1NRDAxX3F2NW9KUnlRWDZsMEZyN2FINDVCNTg1SnRndGVDbWxJa2lWeE1IekVDTlprcXZqRnNlY0dtSUVWNDdZRUtQMUVTTENyNEVxdWpQVW92N2lZcU9MZ3l6NzJ2eG5JVl9RZVBCS2s2b3RwQUFRU3VLbWIxRzRRLV9IYW1BZTBtUUJRdng0WEw2bkkxRjNEVktUZg?oc=5",
+      "publisher": "ThePrint",
+      "published": "Fri, 25 Dec 2026 10:08:44 GMT",
+      "discovered": "2026-12-26",
+      "review_status": "pending",
+      "note": "Discovery only; no inspection outcome verified."
+    },
+    {
+      "id": "8a626b341f3aa82a9508",
+      "title": "Unreviewed source link",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQRGtPMnN1S19CdVF0b2tUc0xfUGlHY3I3SnJLdHIzdXZ0bzMyVWNoSU1JM1BaNU1EZUVPaHhRSDB5LTVUajQ2UmdqV2FORlpWNmY3RFZPRDBKU29TSV90cG1wUkZHVnFzTVduNjF6UjNDZWJ6OUJUQ0dlQzZLa1VaTzNWcm1nYTQtTWs2eHI1MHdaUFBSbjlfbHpkekxiTEtaSE5SZEMxS2cyM0NJbVJPekVlMEZLcEtqWUJTSDB0NGRpMjN0REM2UzRKUm5ibjJ1LXJDSlRFV3Q4RDFlSDBhWVJUWlVKdWN1UFcwZHp0TTNwamE0QmkzYUlvUklTanNEQVphM3l2LUZGa0ZGYXdPcS1ocmhod21YUXpqQzJyOHBjRHA1eFZNVUUtMUJOWEVOdEV2Q2NXdEZEcWFpYkN4Z0xXeUZlMmI5a1V0b0VLRTYtMHp3RzFEcGY5OFdTWjlVRmNr0gHjAkFVX3lxTFBEa08yc3VLX0J1UXRva1RzTF9QaUdjcjdKckt0cjN1dnRvMzJVY2hJTUkzUFo1TURlRU9oeFFIMHktNVRqNDZSZ2pXYU5GWlY2ZjdEVk9EMEpTb1NJX3RwbXBSRkdWcXNNV242MXpSM0NlYno5QlRDR2VDNktrVVpPM1ZybWdhNC1NazZ4cjUwd1pQUFJuOV9semR6TGJMS1pITlJkQzFLZzIzQ0ltUk96RWUwRktwS2pZQlNIMHQ0ZGkyM3REQzZTNEpSbmJuMnUtckNKVEVXdDhEMWVIMGFZUlRaVUp1Y3VQVzBkenRNM3BqYTRCaTNhSW9SSVNqc0RBWmEzeXYtRkZrRkZhd09xLWhyaGh3bVhRempDMnI4cGNEcDV4Vk1VRS0xQk5YRU50RXZDY1d0RkRxYWliQ3hnTFd5RmUyYjlrVXRvRUtFNi0wendHMURwZjk4V1NaOVVGY2s?oc=5",
+      "publisher": "The Times of India",
+      "published": "Fri, 25 Dec 2026 11:15:00 GMT",
+      "discovered": "2026-12-26",
       "review_status": "pending",
       "note": "Discovery only; no inspection outcome verified."
     }
